@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تنظیمات</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+.light{
+    background:white;
+    color:black;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Kian</div>
+
+<nav>
+
+<a href="index.html">خانه</a>
+<a href="account.html">حساب</a>
+<a href="shop.html">فروشگاه</a>
+<a href="games.html">گیم</a>
+<a href="movies.html">فیلم و سریال</a>
+<a href="support.html">💬 پشتیبانی</a>
+
+</nav>
+
+</header>
+
+<div class="hero">
+
+<h1>⚙️ تنظیمات</h1>
+
+<div class="box">
+
+<h2>حالت صفحه</h2>
+
+<br>
+
+<button onclick="changeTheme()" class="btn">
+🌙 روشن / تیره
+</button>
+
+<br><br><br>
+
+<h2>🌍 زبان</h2>
+
+<br>
+
+<select style="width:220px;padding:12px;font-size:18px;border-radius:10px;">
+<option>فارسی 🇮🇷</option>
+<option>English 🇺🇸</option>
+</select>
+
+</div>
+
+</div>
+
+<script>
+
+function changeTheme(){
+    document.body.classList.toggle("light");
+}
+
+</script>
+
+</body>
+</html>
